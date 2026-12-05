@@ -6,7 +6,7 @@
 
 ## Overview
 
-This repository contains ten QGIS projects completed for GIST 604B at the University of Arizona. The tutorials cover a variety of GIS workflows, including working with coordinate systems, managing spatial data, editing attributes, performing spatial analysis, and creating maps. Each tutorial includes a QGIS project file and a screenshot of the completed work. The assignment provided an opportunity to become more familiar with QGIS and practice using open-source software for different types of GIS analysis.
+This repository contains ten QGIS projects completed for GIST 604B at the University of Arizona. The tutorials cover different aspects of working with GIS data, including coordinate systems, attribute tables, raster and vector analysis, and creating maps. Each tutorial includes a QGIS project file and a screenshot of the completed work. I have worked with QGIS and ArcGIS Pro before, but this assignment gave me some more practice with tools and workflows that I haven't used as frequently in QGIS.
 
 ## Software Environment
 
@@ -31,17 +31,17 @@ This repository contains ten QGIS projects completed for GIST 604B at the Univer
 ## Skills Demonstrated
 
 - Working with coordinate reference systems and map projections
-- Importing and managing vector and raster datasets
-- Working with attribute tables and field calculations
-- Importing spreadsheets and CSV files
-- Applying vector and raster symbology
-- Performing raster calculations and analysis
+- Importing and managing vector and raster data
+- Editing attribute tables and calculating new fields
+- Importing and mapping data from spreadsheets and CSV files
+- Styling vector and raster layers
+- Performing raster calculations
 - Joining tabular data to spatial features
-- Performing spatial joins and spatial queries
+- Performing spatial joins and queries
 - Georeferencing aerial imagery using ground control points
-- Creating map layouts with titles, scale bars, north arrows, and coordinate grids
-- Organizing GIS projects and documenting work through GitHub
+- Creating map layouts with scale bars, north arrows, and coordinate grids
+- Organizing QGIS projects and sharing work through GitHub
 
 ## Reflection
 
-Working through these tutorials helped me become more comfortable using QGIS and understanding how its tools and workflows compare to ArcGIS Pro. I was already familiar with many of the GIS concepts covered, but it was useful to see how some of the same operations are performed in different software. The table joins and raster calculations were probably the most challenging parts, particularly when dealing with field types and troubleshooting processing errors. I also spent quite a bit of time figuring out the map layout settings, especially getting the coordinate grid labels to display correctly. The georeferencing tutorial was interesting because it demonstrated how aerial imagery without spatial referencing can be aligned with existing geographic data. Overall, the tutorials reinforced the importance of checking data formats, coordinate systems, and processing settings when working with GIS data. I can see myself using QGIS more often for spatial analysis, remote sensing, and environmental mapping projects, especially when open-source software is a practical alternative to ArcGIS Pro.
+I was already familiar with a lot of the GIS concepts covered in these tutorials, but it was helpful to get more practice doing them in QGIS rather than ArcGIS Pro. Some of the tools work a little differently, and I ran into a few issues with the table joins, raster calculations, and getting the coordinate labels to display correctly on my map. Most of those problems came down to figuring out how QGIS handles certain data types or finding the right settings. I particularly liked the georeferencing tutorial because I can see myself using that quite a bit with historical aerial imagery and maps. One project I've been working on involves mapping landslides in the Adirondacks, and being able to georeference older imagery could help me look at how individual slides have changed over time or identify older slides that might not be visible in more recent imagery. I could also use some of the raster analysis and spatial query tools to compare landslide locations with things like slope, elevation, and land cover. Overall, I think QGIS will be useful to have alongside ArcGIS Pro, especially for projects where I want to use open-source tools or share workflows with other people without requiring proprietary software.
